@@ -1,7 +1,14 @@
 import re
 
 import streamlit as st
-from agents import build_reader_agent, build_search_agent, writer_chain, critic_chain
+import os
+
+# Load API keys from Streamlit Cloud secrets
+for key in ["GROQ_API_KEY", "TAVILY_API_KEY"]:
+    if key in st.secrets:
+        os.environ[key] = st.secrets[key]
+
+from agents import build_search_agent, build_reader_agent, writer_chain, critic_chain
 
 # ── Page config ──────────────────────────────────────────────────────────────
 st.set_page_config(
