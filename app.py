@@ -189,6 +189,20 @@ html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
     background: rgba(255,140,50,0.12) !important; border: 1px solid rgba(255,140,50,0.3) !important;
     border-radius: 10px;
 }
+            
+/* Fix research topic input visibility */
+.stTextInput input {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
+    border: 1px solid #ff8c32 !important;
+}
+
+/* Placeholder text */
+.stTextInput input::placeholder {
+    color: #777777 !important;
+    opacity: 1 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
